@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Join the Grandma’s More Poly Than Me Project. We are looking for a video editor, background vocalists, polycules to film, and a rock star to sing with their grandma.">
+  <title>A Tribute to Grandma | PolyFest Berlin</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .pf-page { --ink:#271037; --muted:#594c63; --plum:#340c46; --pink:#e50051; --blue:#0052cc; color:var(--ink); }
+    .pf-hero { position:relative; overflow:hidden; padding:clamp(4rem,9vw,8rem) max(1.25rem,calc((100vw - 1120px)/2)); color:#fff; background:radial-gradient(ellipse at 85% 0%,rgba(255,255,255,.2),transparent 35%),linear-gradient(130deg,#1b174f,#6600a8 55%,#e50068); }
+    .pf-hero::after { content:'♪'; position:absolute; right:8%; bottom:-4rem; color:rgba(255,255,255,.1); font-size:clamp(12rem,30vw,27rem); line-height:1; pointer-events:none; }
+    .pf-kicker { margin:0 0 1rem; font-size:.85rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
+    .pf-hero-top { position:relative; z-index:1; display:grid; grid-template-columns:minmax(0,1.3fr) minmax(220px,.7fr); align-items:center; gap:2rem; max-width:1000px; margin:0 auto; }
+    .pf-hero-top h1 { max-width:680px; margin:0; font-size:clamp(2.7rem,5.5vw,5.2rem); line-height:.98; letter-spacing:-.045em; }
+    .pf-hero-subtitle { margin:1rem 0 0; font-size:clamp(1.25rem,2.5vw,1.8rem); font-weight:750; }
+    .pf-grandma-portrait { display:block; width:100%; max-height:390px; object-fit:cover; object-position:center 35%; border:3px solid #ffffffb0; border-radius:24px; box-shadow:0 18px 42px #18082455; }
+    .pf-recruitment { position:relative; z-index:1; max-width:1000px; margin:2rem auto 0; padding:clamp(1.5rem,4vw,2.5rem); border:2px solid #ffffff70; border-radius:24px; background:linear-gradient(120deg,#fff 0%,#ffe4f2 100%); color:#340c46; box-shadow:0 18px 40px #18082445; }
+    .pf-recruitment h2 { max-width:780px; margin:0 0 1.2rem; color:#340c46; font-size:clamp(1.7rem,3.6vw,2.7rem); line-height:1.08; letter-spacing:-.03em; }
+    .pf-recruitment ul { display:grid; grid-template-columns:1fr 1fr; gap:.75rem; margin:0; padding:0; list-style:none; }
+    .pf-recruitment li { display:flex; align-items:center; gap:1rem; min-height:104px; padding:1.15rem; border:1px solid #f0c5dc; border-radius:18px; background:#fff; box-shadow:0 8px 20px #6b174518; font-size:clamp(1.05rem,1.8vw,1.2rem); font-weight:800; line-height:1.35; transition:transform .18s ease, box-shadow .18s ease; }
+    .pf-recruitment li:hover { transform:translateY(-3px); box-shadow:0 12px 24px #6b174526; }
+    .pf-role-symbol { display:grid; flex:0 0 48px; width:48px; height:48px; place-items:center; border-radius:14px; color:#fff; background:linear-gradient(145deg,#e50051,#8b19a6); font-size:1.6rem; }
+    .pf-recruitment-cta { display:inline-flex; align-items:center; justify-content:center; min-height:50px; margin-top:1.2rem; padding:.8rem 1.2rem; border-radius:999px; color:#fff; background:#b00068; font-weight:850; text-decoration:none; }
+    .pf-recruitment-cta:hover { background:#82004f; }
+    .pf-button { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:.8rem 1.2rem; border:2px solid white; border-radius:999px; background:#fff; color:#340c46; font-weight:800; text-decoration:none; }
+    .pf-button--outline { background:transparent; color:#fff; }
+    .pf-wrap { width:min(100% - 2rem,1000px); margin:0 auto; }
+    .pf-stats { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; margin-top:-2.25rem; position:relative; z-index:2; overflow:hidden; border-radius:20px; background:#eadff0; box-shadow:0 14px 34px #2d0d3c20; }
+    .pf-stat { padding:1.5rem; text-align:center; background:#fff; }
+    .pf-stat strong { display:block; color:#6600a8; font-size:clamp(1.8rem,4vw,2.7rem); line-height:1.1; }
+    .pf-stat span { display:block; margin-top:.35rem; color:var(--muted); font-weight:650; }
+    .pf-section { padding:clamp(3.5rem,7vw,6rem) 0; }
+    .pf-section + .pf-section { padding-top:0; }
+    .pf-eyebrow { margin:0 0 .6rem; color:#b00068; font-size:.82rem; font-weight:850; letter-spacing:.13em; text-transform:uppercase; }
+    .pf-section h2 { margin:0 0 1rem; color:var(--plum); font-size:clamp(2rem,4vw,3rem); line-height:1.08; letter-spacing:-.03em; }
+    .pf-section p { color:var(--muted); font-size:1.08rem; }
+    .pf-story { max-width:760px; }
+    .pf-story p + p { margin-top:1rem; }
+    .pf-callout { display:grid; grid-template-columns:1fr; gap:2rem; padding:clamp(1.5rem,4vw,3rem); border-radius:24px; color:#fff; background:linear-gradient(135deg,#340c46,#6600a8); }
+    .pf-callout h2 { color:#fff; }
+    .pf-callout p { color:#f1e8f7; }
+    .pf-callout .pf-eyebrow { color:#ffc2df; }
+    .pf-roles { display:grid; grid-template-columns:1fr 1fr; gap:1rem; align-content:center; }
+    .pf-role { padding:1.2rem; border:1px solid #ffffff35; border-radius:16px; background:#ffffff10; }
+    .pf-role h3 { margin:0 0 .7rem; font-size:1.05rem; letter-spacing:.06em; }
+    .pf-role ul { margin:0; padding-left:1.2rem; }
+    .pf-role li { margin:.55rem 0; }
+    .pf-role p { margin:.5rem 0 0; font-size:.95rem; }
+    .pf-storyboard { display:grid; gap:1.5rem; margin-top:1.75rem; }
+    .pf-storybeat { overflow:hidden; border:1px solid #e8ddec; border-radius:22px; background:#fff; box-shadow:0 12px 32px #340c4610; }
+    .pf-storybeat__copy { padding:clamp(1.2rem,3vw,2rem); }
+    .pf-storybeat h3 { margin:0 0 .65rem; color:#6600a8; font-size:clamp(1.3rem,2.4vw,1.7rem); }
+    .pf-storybeat p { margin:0; font-size:1.05rem; }
+    .pf-storybeat figure { margin:0; background:#21142e; }
+    .pf-storybeat img { display:block; width:100%; max-height:500px; object-fit:cover; }
+    .pf-storybeat figcaption { padding:.65rem 1rem; color:#fff; font-size:.9rem; }
+    .pf-download { display:inline-flex; margin-top:1.3rem; padding:.8rem 1.15rem; border-radius:999px; background:#f6eaf5; color:#4d126c; font-weight:800; text-decoration:none; }
+    .pf-listen { max-width:1000px; margin:2.5rem auto 1.5rem; padding:clamp(1.2rem,3vw,2rem); border:1px solid #eaddec; border-radius:22px; background:#fff; box-shadow:0 12px 32px #340c4610; }
+    .pf-listen h2 { margin:0 0 1rem; color:#340c46; font-size:clamp(1.6rem,3vw,2.2rem); }
+    .pf-soundcloud { display:block; width:100%; height:450px; border:0; border-radius:14px; background:#f4eff6; }
+    .pf-listen-link { display:inline-block; margin-top:1rem; color:#8d075e; font-weight:750; }
+    @media(max-width:600px) { .pf-soundcloud { height:380px; } }
+    .pf-lyrics { margin:0 auto 2.5rem; padding:clamp(1.25rem,3vw,2rem); border-radius:24px; color:#fff; background:#21142e; }
+    .pf-lyrics summary { cursor:pointer; list-style:none; color:#fff; font-size:1.3rem; font-weight:900; letter-spacing:.06em; }
+    .pf-lyrics summary::-webkit-details-marker { display:none; }
+    .pf-lyrics summary::after { content:'＋'; float:right; color:#ffc4e2; }
+    .pf-lyrics[open] summary::after { content:'−'; }
+    .pf-lyrics-content { padding-top:1.25rem; }
+    .pf-lyrics h2 { color:#fff; }
+    .pf-lyrics-intro { color:#e8ddec !important; }
+    .pf-lyrics-grid { display:grid; grid-template-columns:1fr 1fr; gap:1rem 2rem; margin-top:1.4rem; }
+    .pf-lyrics h3 { margin:1.2rem 0 .5rem; color:#ffc4e2; font-size:1.05rem; }
+    .pf-lyrics p { margin:.1rem 0; color:#fff; font-size:1rem; line-height:1.7; }
+    .pf-lyrics .chorus { padding:1.2rem; border-radius:16px; background:#ffffff12; }
+    .pf-note { max-width:700px; margin:1rem auto 0; text-align:center; font-size:.95rem !important; }
+    .pf-next { padding:2rem; border-radius:24px; text-align:center; background:linear-gradient(135deg,#f4e6ff,#ffe5f0); }
+    .pf-next p { max-width:620px; margin:.5rem auto 1.4rem; }
+    .pf-next .pf-button { background:#6600a8; border-color:#6600a8; color:white; }
+    .pf-footer { padding:2rem 1rem; color:#eee; text-align:center; background:#21142e; }
+    .pf-footer a { color:#fff; }
+    @media(max-width:700px) { .pf-recruitment ul { grid-template-columns:1fr; } .pf-hero-top { grid-template-columns:1fr; gap:1.25rem; } .pf-grandma-portrait { width:min(100%,420px); max-height:480px; margin:0 auto; } .pf-lyrics-grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+<header>
+  <a href="index.html" class="logo-container" aria-label="Poly Speed Dating home"><div class="logo"><img src="images/PSD-logo.png" alt="PSD Logo"></div></a>
+  <button class="hamburger" id="hamburger" aria-label="Open navigation" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  <nav id="nav" aria-label="Main navigation">
+    <a href="index.html">Home</a><a href="identity.html">Identity</a><a href="polyfest.html">PolyFest 2026</a><a href="polyfolk.html" aria-current="page">PolyFolk Project</a><a href="polymerch.html">PolyMerch</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+  </nav>
+</header>
+<main class="pf-page">
+  <section class="pf-hero">
+    <div class="pf-hero-top">
+      <div><p class="pf-kicker">PolyFest Berlin • Community-made anthem</p><h1>A tribute to Grandma</h1><p class="pf-hero-subtitle">Is your Grandma also Poly?</p></div>
+      <img class="pf-grandma-portrait" src="images/grandma/grandma.png" alt="A granddaughter hugging her grandmother">
+    </div>
+    <section class="pf-recruitment" aria-labelledby="recruitment-heading">
+      <h2 id="recruitment-heading">We’re looking for people to join our project as:</h2>
+      <ul>
+        <li><span class="pf-role-symbol" aria-hidden="true">🎬</span><span>Video editor</span></li>
+        <li><span class="pf-role-symbol" aria-hidden="true">🎤</span><span>Background vocalists for the chorus</span></li>
+        <li><span class="pf-role-symbol" aria-hidden="true">📱</span><span>People who can film their polycules lip-syncing to the song</span></li>
+        <li><span class="pf-role-symbol" aria-hidden="true">🌟</span><span>Rock star: you and your grandma singing the song</span></li>
+      </ul>
+      <a class="pf-recruitment-cta" href="mailto:hi@polyfest.de?subject=I%20want%20to%20make%20grandma%20happen&amp;body=Which%20part%20you%20would%20like%20to%20contribute%20to%3A%20">Email us to join the project</a>
+    </section>
+  </section>
+  <div class="pf-wrap">
+    <section class="pf-listen" aria-labelledby="listen-title">
+      <h2 id="listen-title">Listen to the song</h2>
+      <iframe
+        class="pf-soundcloud"
+        title="Grandma’s More Poly Than Me on SoundCloud"
+        loading="lazy"
+        allow="autoplay"
+        src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/polyfolk/sets/grandmas-more-poly-than-me&amp;color=%23e50051&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=false&amp;visual=true">
+      </iframe>
+      <a class="pf-listen-link" href="https://m.soundcloud.com/polyfolk/sets/grandmas-more-poly-than-me?si=b7d935b00a1243ce8c650636c44da2be&amp;utm_source=clipboard&amp;utm_medium=text&amp;utm_campaign=social_sharing" target="_blank" rel="noopener noreferrer">Open the playlist on SoundCloud</a>
+    </section>
+    <details class="pf-lyrics" id="lyrics">
+      <summary>VIEW LYRICS</summary>
+      <div class="pf-lyrics-content">
+      <p class="pf-eyebrow">PolyFolk • “Grandma’s More Poly Than Me”</p><h2>The lyrics</h2>
+      <p class="pf-lyrics-intro">Written in Ash’s PolyFest songwriting workshop.</p>
+      <div class="pf-lyrics-grid">
+        <div><h3>Verse 1</h3><p>My neighbour told me that my boyfriend cheats on me<br>Tried to explain it, but she said it could not be<br>The barman said there's too much poly in Berlin<br>I told my doctor, but she acted kind of mean<br>But the person I was most scared to tell finally spilled the tea<br>Turns out, Grandma's more poly than me</p></div>
+        <div class="chorus"><h3>Chorus</h3><p>Grandma's more poly than me<br>She's kissing girls since '83<br>Grandma's more poly than me<br>Grandma's more poly than me<br>I don't need to pay for therapy<br>Grandma's more poly than me</p></div>
+        <div><h3>Verse 2</h3><p>I told my mom I'm poly<br>But she didn't understand it<br>Tried my best, but it was like we spoke a different language<br>Came out to my dad, he was shocked, so shocked he fainted<br>As if he didn't want to see the picture I'd painted<br>But the person I was most scared to tell finally spilled the tea<br>Turns out, Grandma's more poly than me</p></div>
+        <div class="chorus"><h3>Chorus</h3><p>Grandma's more poly than me<br>She's kissing girls since '83<br>Grandma's more poly than me<br>Grandma's more poly than me<br>I'm not the only weirdo in my family<br>Grandma's more poly than me</p></div>
+      </div>
+      </div>
+    </details>
+    <section class="pf-section">
+      <p class="pf-eyebrow">The concept</p><h2>How the story unfolds</h2>
+      <p class="pf-story">When we started planning the first PolyFest, Ficho dreamed of creating our own polyamory song. Thanks to Ash’s songwriting workshop, that dream came true in just 90 minutes—and the song is brilliant. This is our plan for bringing it to life as a warm, playful community video, from the workshop where it began to Grandma joining the final chorus.</p>
+      <div class="pf-storyboard">
+        <article class="pf-storybeat">
+          <div class="pf-storybeat__copy"><h3>Start where the song began</h3><p>Open with a few lively glimpses from the songwriting workshop: the first ideas, people reacting, and the moment the song starts to come together. Let the original room sound breathe briefly before Ash’s guitar carries us into the track.</p></div>
+          <figure><img src="images/grandma/comet.png" alt="Community members together on a video call"><figcaption>A glimpse of the community behind the song.</figcaption></figure>
+        </article>
+        <article class="pf-storybeat">
+          <div class="pf-storybeat__copy"><h3>Ash introduces the story</h3><p>Cut to Ash singing and playing guitar directly to camera in a relaxed, welcoming setting. As the first verse names the neighbour, barman and doctor, bring in short, playful lip-sync clips from contributors. Keep the performances natural and affectionate, like friends sharing an inside joke.</p></div>
+          <figure><img src="images/grandma/polycule.jpg" alt="Three smiling people together, representing contributors singing to camera"><figcaption>Friends and partners bring the verse to life.</figcaption></figure>
+        </article>
+        <article class="pf-storybeat">
+          <div class="pf-storybeat__copy"><h3>Let the chorus grow</h3><p>When the hook arrives, widen the frame and invite everyone in. Cut between singers recording the chorus and polycules sharing everyday closeness: laughing, leaning together, a consensual kiss or a cosy cuddle. The energy should feel joyful and welcoming, with background voices building into a community singalong.</p></div>
+          <figure><img src="images/grandma/triad.jpg" alt="Three smiling people standing close together"><figcaption>Make the chorus feel like the whole community is singing.</figcaption></figure>
+        </article>
+        <article class="pf-storybeat">
+          <div class="pf-storybeat__copy"><h3>Show many ways to be together</h3><p>As the second verse moves through coming out to family, show a changing mix of relationship styles and chosen family. Contributors can hold signs, share a small moment together or simply lip-sync their line. Use quick, warm cuts so the different connections feel like a celebration rather than an explanation.</p></div>
+          <figure><img src="images/grandma/par met2.jpg" alt="Three partners holding partner and metamour signs"><figcaption>Different connections, all part of the story.</figcaption></figure>
+        </article>
+        <article class="pf-storybeat">
+          <div class="pf-storybeat__copy"><h3>Grandma steals the final chorus</h3><p>For the final chorus, bring in a real grandmother and grandchild if both would enjoy taking part. They can sing together, hug or share a simple look to camera; a poly-themed shirt is optional. Build to a joyful closing montage of Grandma, the grandchild and the wider polycule singing the hook together.</p></div>
+          <figure><img src="images/grandma/grandma.png" alt="A granddaughter embracing her grandmother"><figcaption>The dream ending: Grandma joins the chorus.</figcaption></figure>
+        </article>
+        <article class="pf-storybeat">
+          <div class="pf-storybeat__copy"><h3>Finish on a shared moment</h3><p>Let the last note land on the group together, then hold a beat on laughter, a wave or a final singalong before the music fades. Edit a widescreen 16:9 version for YouTube and the web, plus a vertical 9:16 cut for Reels, TikTok and Shorts. When filming, keep faces and important action near the centre and capture both orientations when possible.</p></div>
+          <figure><img src="images/grandma/par met.jpg" alt="A group smiling together and holding partner and metamour signs"><figcaption>One community ending, ready for both wide and vertical screens.</figcaption></figure>
+        </article>
+      </div>
+      <p class="pf-note">Please record in colour and send the original clips where possible. The final edit can choose warm black and white, natural colour or a selective colour reveal. Only share footage you’re comfortable contributing.</p>
+      <a class="pf-download" href="assets/PolyFolk_Music_Video_Concept_and_Lyrics.pdf" download>Download the full video concept &amp; lyrics (PDF)</a>
+    </section>
+    <section class="pf-section"><div class="pf-next"><p class="pf-eyebrow">Let’s make some music</p><h2>Want to sing, film or edit?</h2><p>Tell us how you’d like to join in. We’d love to hear from singers, editors, polycules and anyone ready to bring Grandma into the chorus.</p><a class="pf-button" href="mailto:hi@polyfest.de?subject=I%20want%20to%20make%20grandma%20happen&amp;body=Which%20part%20you%20would%20like%20to%20contribute%20to%3A%20">Email us to join the project</a></div><p class="pf-note">Thank you to everyone who made PolyFest 2026 possible. We are so proud! See you in 2027!<br><strong>Ficho</strong></p></section>
+  </div>
+</main>
+<footer class="pf-footer"><p>The Grandma’s More Poly Than Me Project is part of <a href="polyfest.html">PolyFest Berlin</a>.</p><a href="index.html">Poly Speed Dating Berlin</a></footer>
+<script>
+  const menuButton = document.getElementById('hamburger');
+  const menu = document.getElementById('nav');
+  menuButton.addEventListener('click', () => {
+    const open = menu.classList.toggle('active');
+    menuButton.classList.toggle('active', open);
+    menuButton.setAttribute('aria-expanded', String(open));
+    menuButton.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+  });
+  menu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    menu.classList.remove('active'); menuButton.classList.remove('active');
+    menuButton.setAttribute('aria-expanded', 'false'); menuButton.setAttribute('aria-label', 'Open navigation');
+  }));
+</script>
+</body>
+</html>
