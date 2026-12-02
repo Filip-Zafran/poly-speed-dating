@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Join the Grandma’s More Poly Than Me Project. We are looking for a video editor, background vocalists, polycules to film, and a rock star to sing with their grandma.">
+  <meta name="description" content="Join the Grandma’s More Poly Than Me Project. We are looking for background vocalists and people who want to film themselves lip-syncing to the song.">
   <title>A Tribute to Grandma | PolyFest Berlin</title>
   <link rel="stylesheet" href="style.css">
   <style>
@@ -18,11 +18,14 @@
     .pf-recruitment { position:relative; z-index:1; max-width:1000px; margin:2rem auto 0; padding:clamp(1.5rem,4vw,2.5rem); border:2px solid #ffffff70; border-radius:24px; background:linear-gradient(120deg,#fff 0%,#ffe4f2 100%); color:#340c46; box-shadow:0 18px 40px #18082445; }
     .pf-recruitment h2 { max-width:780px; margin:0 0 1.2rem; color:#340c46; font-size:clamp(1.7rem,3.6vw,2.7rem); line-height:1.08; letter-spacing:-.03em; }
     .pf-recruitment ul { display:grid; grid-template-columns:1fr 1fr; gap:.75rem; margin:0; padding:0; list-style:none; }
+    .pf-recruitment li.pf-priority-role { grid-column:1 / -1; min-height:130px; font-size:clamp(1.35rem,2.5vw,1.8rem); }
+    .pf-recruitment li.pf-priority-role .pf-role-symbol { flex-basis:60px; width:60px; height:60px; font-size:2rem; }
     .pf-recruitment li { display:flex; align-items:center; gap:1rem; min-height:104px; padding:1.15rem; border:1px solid #f0c5dc; border-radius:18px; background:#fff; box-shadow:0 8px 20px #6b174518; font-size:clamp(1.05rem,1.8vw,1.2rem); font-weight:800; line-height:1.35; transition:transform .18s ease, box-shadow .18s ease; }
     .pf-recruitment li:hover { transform:translateY(-3px); box-shadow:0 12px 24px #6b174526; }
     .pf-role-symbol { display:grid; flex:0 0 48px; width:48px; height:48px; place-items:center; border-radius:14px; color:#fff; background:linear-gradient(145deg,#e50051,#8b19a6); font-size:1.6rem; }
     .pf-recruitment-cta { display:inline-flex; align-items:center; justify-content:center; min-height:50px; margin-top:1.2rem; padding:.8rem 1.2rem; border-radius:999px; color:#fff; background:#b00068; font-weight:850; text-decoration:none; }
     .pf-recruitment-cta:hover { background:#82004f; }
+    .pf-recruitment-timing { margin:.9rem 0 0; color:#594c63; font-size:.88rem; line-height:1.55; }
     .pf-button { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:.8rem 1.2rem; border:2px solid white; border-radius:999px; background:#fff; color:#340c46; font-weight:800; text-decoration:none; }
     .pf-button--outline { background:transparent; color:#fff; }
     .pf-wrap { width:min(100% - 2rem,1000px); margin:0 auto; }
@@ -99,12 +102,12 @@
     <section class="pf-recruitment" aria-labelledby="recruitment-heading">
       <h2 id="recruitment-heading">We’re looking for people to join our project as:</h2>
       <ul>
-        <li><span class="pf-role-symbol" aria-hidden="true">🎬</span><span>Video editor</span></li>
-        <li><span class="pf-role-symbol" aria-hidden="true">🎤</span><span>Background vocalists for the chorus</span></li>
-        <li><span class="pf-role-symbol" aria-hidden="true">📱</span><span>People who can film their polycules lip-syncing to the song</span></li>
+        <li class="pf-priority-role"><span class="pf-role-symbol" aria-hidden="true">🎤</span><span>Background vocalists for the chorus</span></li>
+        <li class="pf-priority-role"><span class="pf-role-symbol" aria-hidden="true">📱</span><span>People who want to film themselves lip-syncing to the song</span></li>
         <li><span class="pf-role-symbol" aria-hidden="true">🌟</span><span>Rock star: you and your grandma singing the song</span></li>
       </ul>
       <a class="pf-recruitment-cta" href="mailto:hi@polyfest.de?subject=I%20want%20to%20make%20grandma%20happen&amp;body=Which%20part%20you%20would%20like%20to%20contribute%20to%3A%20">Email us to join the project</a>
+      <p class="pf-recruitment-timing">Once we find people in the next few weeks, we’ll create a workgroup and decide on the timeline. Roughly, we want to do this in a few months.</p>
     </section>
   </section>
   <div class="pf-wrap">
